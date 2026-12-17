@@ -1,0 +1,21 @@
+WELL-SANTOS GITHUB PROFILE — SETUP
+
+1. No GitHub, crie um repositório PÚBLICO com o nome exato: well-santos
+   (o mesmo nome do seu usuário). Esse é o repositório especial do perfil.
+
+2. Extraia este ZIP e envie TODOS os arquivos e pastas para a raiz do repositório.
+   A estrutura precisa manter README.md, assets/ e .github/workflows/snake.yml.
+
+3. Faça commit na branch main. O README aparecerá na página do seu perfil.
+
+4. Para a animação da cobrinha: em Settings > Actions > General, permita
+   Actions e habilite permissões de leitura e escrita para GITHUB_TOKEN.
+   Depois abra a aba Actions e execute "Generate contribution snake" uma vez.
+   O workflow também roda automaticamente a cada 12 horas.
+
+5. O cartão de estatísticas e o gráfico de atividade usam serviços externos.
+   Eles podem levar algum tempo para atualizar ou ficar indisponíveis
+   temporariamente por limite de requisições.
+
+Antes de publicar, confira o link do LinkedIn no README e ajuste caso seu URL
+público seja diferente.
